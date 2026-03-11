@@ -1,0 +1,39 @@
+# Unified PII class names for all merged datasets (ID Cards, Bank Statements, General Documents)
+# Map Kaggle/source-specific labels to these four classes for training and inference.
+
+names:
+  0: NAME
+  1: DATE
+  2: SSN
+  3: ADDRESS
+
+# Optional: mapping from common dataset-specific labels to unified classes
+# Used by merge_datasets.py when converting annotations
+label_mapping:
+  name: NAME
+  person_name: NAME
+  full_name: NAME
+  first_name: NAME
+  last_name: NAME
+  date: DATE
+  date_of_birth: DATE
+  dob: DATE
+  expiry_date: DATE
+  issue_date: DATE
+  ssn: SSN
+  social_security: SSN
+  id_number: SSN
+  passport_number: SSN
+  account_number: SSN
+  address: ADDRESS
+  street: ADDRESS
+  city: ADDRESS
+  state: ADDRESS
+  zip: ADDRESS
+  country: ADDRESS
+
+unified_classes:
+  - NAME
+  - DATE
+  - SSN
+  - ADDRESS
